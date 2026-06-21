@@ -1,4 +1,4 @@
-# ApexTrade 🚀
+# ApexTrade 
 
 A high-performance, resilient, and secure FinTech distributed platform built with **Java 21**, **Spring Boot 3.x**, and **Spring Cloud**. ApexTrade replicates a real-world stock trading system where users configure stock price targets that trigger automatic, secure trade execution the moment they're hit.
 
